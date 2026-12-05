@@ -1,1 +1,1693 @@
-{}
+{
+  "absorption": {
+    "word": "absorption",
+    "definition": "the process by which digested food molecules pass into the blood or lymph",
+    "variations": [
+      "absorption"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg016_sec001"
+    ]
+  },
+  "acne": {
+    "word": "acne",
+    "definition": "small skin spots or pimples that appear during puberty due to increased oil production",
+    "variations": [
+      "acne"
+    ],
+    "emoji": "🪞",
+    "pages": [
+      "pg029_sec001",
+      "pg031_sec001"
+    ]
+  },
+  "adolescence": {
+    "word": "adolescence",
+    "definition": "The stage between childhood and adulthood when the body and mind go through many changes. A person in this stage is an adolescent.",
+    "variations": [
+      "adolescence",
+      "adolescent",
+      "adolescents"
+    ],
+    "emoji": "🧍",
+    "pages": [
+      "pg027_sec001",
+      "pg028_sec001",
+      "pg032_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001"
+    ]
+  },
+  "air": {
+    "word": "air",
+    "definition": "The mixture of gases around us that plants and animals need to live.",
+    "variations": [
+      "air"
+    ],
+    "emoji": "🌬️",
+    "pages": [
+      "pg012_sec001",
+      "pg018_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg025_sec001",
+      "pg036_sec001",
+      "pg060_sec001",
+      "pg063_sec001"
+    ]
+  },
+  "arithmetic operator": {
+    "word": "arithmetic operator",
+    "definition": "A symbol that tells a program to do a calculation, such as adding, subtracting, multiplying or dividing.",
+    "variations": [
+      "arithmetic operator",
+      "arithmetic operators"
+    ],
+    "emoji": "➗",
+    "pages": [
+      "pg070_sec001"
+    ]
+  },
+  "asexual reproduction": {
+    "word": "asexual reproduction",
+    "definition": "Reproduction involving one parent and no joining of reproductive cells.",
+    "variations": [
+      "asexual reproduction"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg038_sec001",
+      "pg039_sec001"
+    ]
+  },
+  "attract": {
+    "word": "attract",
+    "definition": "To pull something closer or draw its interest. For example, the unlike poles of two magnets pull towards each other.",
+    "variations": [
+      "attract",
+      "attracts",
+      "attracted",
+      "attraction"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001"
+    ]
+  },
+  "bacteria": {
+    "word": "bacteria",
+    "definition": "Tiny living organisms. Some help break down food in the gut, while others can cause illness.",
+    "variations": [
+      "bacteria",
+      "bacterium"
+    ],
+    "emoji": "🔬",
+    "pages": [
+      "pg010_sec001",
+      "pg047_sec001"
+    ]
+  },
+  "balanced diet": {
+    "word": "balanced diet",
+    "definition": "Eating a suitable variety and amount of foods to give the body the nutrients it needs.",
+    "variations": [
+      "balanced diet",
+      "balanced diets"
+    ],
+    "emoji": "🥗",
+    "pages": [
+      "pg008_sec001",
+      "pg015_sec001",
+      "pg025_sec001",
+      "pg028_sec001",
+      "pg031_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg047_sec001"
+    ]
+  },
+  "bar magnet": {
+    "word": "bar magnet",
+    "definition": "A magnet in the shape of a straight bar, with a pole at each end.",
+    "variations": [
+      "bar magnet",
+      "bar magnets"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "bile": {
+    "word": "bile",
+    "definition": "A liquid made by the liver that helps the body digest fats.",
+    "variations": [
+      "bile"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg010_sec001"
+    ]
+  },
+  "carbohydrates": {
+    "word": "carbohydrates",
+    "definition": "Nutrients, such as sugars and starches, that are a source of energy for the body.",
+    "variations": [
+      "carbohydrates",
+      "carbohydrate"
+    ],
+    "emoji": "🍞",
+    "pages": [
+      "pg010_sec001",
+      "pg014_sec001",
+      "pg025_sec001"
+    ]
+  },
+  "cardinal directions": {
+    "word": "cardinal directions",
+    "definition": "The four main directions on a compass: north, east, south and west.",
+    "variations": [
+      "cardinal directions",
+      "cardinal direction"
+    ],
+    "emoji": "🧭",
+    "pages": [
+      "pg060_sec001"
+    ]
+  },
+  "chlorophyll": {
+    "word": "chlorophyll",
+    "definition": "The green substance in plants that absorbs light for photosynthesis.",
+    "variations": [
+      "chlorophyll"
+    ],
+    "emoji": "🍃",
+    "pages": [
+      "pg021_sec001",
+      "pg036_sec001"
+    ]
+  },
+  "chyme": {
+    "word": "chyme",
+    "definition": "semi-fluid mixture of partially digested food, water, stomach acid (hydrochloric acid) and digestive enzymes formed in the stomach, which passes into small intestine for further digestion and nutrient absorption",
+    "variations": [
+      "chyme"
+    ],
+    "emoji": "🥣",
+    "pages": [
+      "pg010_sec001",
+      "pg016_sec001"
+    ]
+  },
+  "code block": {
+    "word": "code block",
+    "definition": "An instruction or group of instructions in a form that can be joined to other blocks to build a program.",
+    "variations": [
+      "code block",
+      "code blocks"
+    ],
+    "emoji": "🧩",
+    "pages": [
+      "pg066_sec001",
+      "pg071_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg079_sec001",
+      "pg080_sec001",
+      "pg082_sec001",
+      "pg084_sec001",
+      "pg087_sec001"
+    ]
+  },
+  "comparison operator": {
+    "word": "comparison operator",
+    "definition": "A symbol or block that compares two values, for example to check whether one is greater than the other.",
+    "variations": [
+      "comparison operator",
+      "comparison operators"
+    ],
+    "emoji": "⚖️",
+    "pages": [
+      "pg070_sec001"
+    ]
+  },
+  "compass": {
+    "word": "compass",
+    "definition": "A tool with a magnetic needle used to find directions.",
+    "variations": [
+      "compass",
+      "compasses"
+    ],
+    "emoji": "🧭",
+    "pages": [
+      "pg060_sec001"
+    ]
+  },
+  "conclusion": {
+    "word": "conclusion",
+    "definition": "What you can say in answer to the question you investigated, based on what you found in an experiment.",
+    "variations": [
+      "conclusion",
+      "conclusions"
+    ],
+    "emoji": "📝",
+    "pages": [
+      "pg020_sec001",
+      "pg022_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg027_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg061_sec001",
+      "pg062_sec001"
+    ]
+  },
+  "condition": {
+    "word": "condition",
+    "definition": "an event that is used for controlling the decision and repetition control structures",
+    "variations": [
+      "condition",
+      "conditions"
+    ],
+    "emoji": "❓",
+    "pages": [
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg018_sec001",
+      "pg025_sec001",
+      "pg030_sec001",
+      "pg037_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg073_sec001",
+      "pg075_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg080_sec001",
+      "pg082_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "constipation": {
+    "word": "constipation",
+    "definition": "Difficulty passing faeces, which may be hard or dry.",
+    "variations": [
+      "constipation"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg012_sec001",
+      "pg015_sec001"
+    ]
+  },
+  "control structure": {
+    "word": "control structure",
+    "definition": "A way to organise instructions so a program runs them in order, repeats them or chooses which to run.",
+    "variations": [
+      "control structure",
+      "control structures"
+    ],
+    "emoji": "🧩",
+    "pages": [
+      "pg065_sec001",
+      "pg066_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg085_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "decision control structure": {
+    "word": "decision control structure",
+    "definition": "A way to make a program choose which instructions to run based on whether a condition is true.",
+    "variations": [
+      "decision control structure",
+      "decision control structures"
+    ],
+    "emoji": "🔀",
+    "pages": [
+      "pg065_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001"
+    ]
+  },
+  "digestion": {
+    "word": "digestion",
+    "definition": "The breaking down of food into forms that the body can take in and use.",
+    "variations": [
+      "digestion",
+      "digest"
+    ],
+    "emoji": "🍽️",
+    "pages": [
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg026_sec001"
+    ]
+  },
+  "digestive enzymes": {
+    "word": "digestive enzymes",
+    "definition": "chemicals that aid in the digestion of food in the digestive system",
+    "variations": [
+      "digestive enzymes",
+      "digestive enzyme"
+    ],
+    "emoji": "🧪",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg016_sec001"
+    ]
+  },
+  "digestive system": {
+    "word": "digestive system",
+    "definition": "The organs that break down food, absorb nutrients and remove waste that is left over.",
+    "variations": [
+      "digestive system",
+      "digestive systems"
+    ],
+    "emoji": "🍽️",
+    "pages": [
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001"
+    ]
+  },
+  "digestive tract": {
+    "word": "digestive tract",
+    "definition": "The passage that food travels through, from the mouth to the anus.",
+    "variations": [
+      "digestive tract",
+      "digestive tracts"
+    ],
+    "emoji": "🍽️",
+    "pages": [
+      "pg008_sec001",
+      "pg011_sec001",
+      "pg012_sec001"
+    ]
+  },
+  "duodenum": {
+    "word": "duodenum",
+    "definition": "The first part of the small intestine, just after the stomach.",
+    "variations": [
+      "duodenum"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg010_sec001"
+    ]
+  },
+  "dynamo": {
+    "word": "dynamo",
+    "definition": "a device that uses magnetic principles to generate electricity from a rotating coil between magnets",
+    "variations": [
+      "dynamo",
+      "dynamos"
+    ],
+    "emoji": "💡",
+    "pages": [
+      "pg061_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "electricity": {
+    "word": "electricity",
+    "definition": "Energy associated with electric charges that can power devices such as lights or radios.",
+    "variations": [
+      "electricity"
+    ],
+    "emoji": "⚡",
+    "pages": [
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "embryo": {
+    "word": "embryo",
+    "definition": "An animal or plant in an early stage of development.",
+    "variations": [
+      "embryo",
+      "embryos",
+      "embryonic stage"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg049_sec001"
+    ]
+  },
+  "experiment": {
+    "word": "experiment",
+    "definition": "A planned test or investigation used to answer a question.",
+    "variations": [
+      "experiment",
+      "experiments"
+    ],
+    "emoji": "🔬",
+    "pages": [
+      "pg006_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg027_sec001",
+      "pg051_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "faeces": {
+    "word": "faeces",
+    "definition": "Solid or semisolid waste that leaves the body after digestion.",
+    "variations": [
+      "faeces"
+    ],
+    "emoji": "🚽",
+    "pages": [
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg014_sec001"
+    ]
+  },
+  "fallopian tube": {
+    "word": "fallopian tube",
+    "definition": "One of the tubes that carries an egg from an ovary towards the uterus.",
+    "variations": [
+      "fallopian tube",
+      "fallopian tubes"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001"
+    ]
+  },
+  "fertilisation": {
+    "word": "fertilisation",
+    "definition": "When a male reproductive cell joins with a female reproductive cell to start the development of a new organism.",
+    "variations": [
+      "fertilisation",
+      "fertilization"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg019_sec001",
+      "pg037_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg046_sec001"
+    ]
+  },
+  "fibre": {
+    "word": "fibre",
+    "definition": "The part of plant foods that the body does not fully digest. It helps food waste move through the intestine.",
+    "variations": [
+      "fibre",
+      "dietary fibre"
+    ],
+    "emoji": "🌾",
+    "pages": [
+      "pg012_sec001"
+    ]
+  },
+  "foetus": {
+    "word": "foetus",
+    "definition": "the developing baby inside the uterus after the embryonic stage",
+    "variations": [
+      "foetus",
+      "foetuses",
+      "fetus",
+      "fetuses"
+    ],
+    "emoji": "👶",
+    "pages": [
+      "pg043_sec001",
+      "pg048_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "force": {
+    "word": "force",
+    "definition": "is a push or pull on objects",
+    "variations": [
+      "force",
+      "forces"
+    ],
+    "emoji": "↔️",
+    "pages": [
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "forever loop": {
+    "word": "forever loop",
+    "definition": "A Scratch loop that repeats its instructions until the program is stopped.",
+    "variations": [
+      "forever loop",
+      "forever loops"
+    ],
+    "emoji": "🔁",
+    "pages": [
+      "pg073_sec001",
+      "pg076_sec001",
+      "pg077_sec001"
+    ]
+  },
+  "gallbladder": {
+    "word": "gallbladder",
+    "definition": "A small organ that stores bile and releases it into the small intestine.",
+    "variations": [
+      "gallbladder",
+      "gall bladder"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001"
+    ]
+  },
+  "gamete": {
+    "word": "gamete",
+    "definition": "A reproductive cell, such as a sperm cell or an egg cell.",
+    "variations": [
+      "gamete",
+      "gametes"
+    ],
+    "emoji": "🔬",
+    "pages": [
+      "pg039_sec001",
+      "pg041_sec001",
+      "pg043_sec001"
+    ]
+  },
+  "germination": {
+    "word": "germination",
+    "definition": "The start of a seed's growth into a new plant.",
+    "variations": [
+      "germination",
+      "germinate",
+      "germinates",
+      "germinating",
+      "germinated"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg023_sec001",
+      "pg037_sec001",
+      "pg066_sec001"
+    ]
+  },
+  "gland": {
+    "word": "gland",
+    "definition": "an organ in the human or animal body that secretes hormones for specific body functions",
+    "variations": [
+      "gland",
+      "glands"
+    ],
+    "emoji": "🧬",
+    "pages": [
+      "pg008_sec001",
+      "pg011_sec001",
+      "pg016_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg049_sec001"
+    ]
+  },
+  "growth": {
+    "word": "growth",
+    "definition": "An increase in the size of a living thing.",
+    "variations": [
+      "growth"
+    ],
+    "emoji": "📏",
+    "pages": [
+      "pg006_sec001",
+      "pg007_sec001",
+      "pg016_sec001",
+      "pg017_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg025_sec001",
+      "pg026_sec001",
+      "pg027_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg037_sec001",
+      "pg039_sec001",
+      "pg041_sec001"
+    ]
+  },
+  "heartburn": {
+    "word": "heartburn",
+    "definition": "A burning feeling in the chest that can occur when acid from the stomach moves up into the oesophagus.",
+    "variations": [
+      "heartburn"
+    ],
+    "emoji": "🔥",
+    "pages": [
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg015_sec001"
+    ]
+  },
+  "hormones": {
+    "word": "hormones",
+    "definition": "chemical substances produced by special group of cells to perform a specific function in the body",
+    "variations": [
+      "hormones",
+      "hormone"
+    ],
+    "emoji": "🧬",
+    "pages": [
+      "pg016_sec001",
+      "pg026_sec001",
+      "pg028_sec001",
+      "pg039_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg048_sec001"
+    ]
+  },
+  "implantation": {
+    "word": "implantation",
+    "definition": "the process by which a fertilised egg attaches to the lining of the uterus",
+    "variations": [
+      "implantation"
+    ],
+    "emoji": "📍",
+    "pages": [
+      "pg043_sec001"
+    ]
+  },
+  "infertility": {
+    "word": "infertility",
+    "definition": "Difficulty in becoming pregnant or in causing a pregnancy.",
+    "variations": [
+      "infertility"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg049_sec001"
+    ]
+  },
+  "iron filings": {
+    "word": "iron filings",
+    "definition": "Very small pieces of iron that can show the pattern of a magnetic field.",
+    "variations": [
+      "iron filings"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg052_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg061_sec001",
+      "pg062_sec001"
+    ]
+  },
+  "large intestine": {
+    "word": "large intestine",
+    "definition": "The part of the digestive tract that absorbs water from the remains of digested food and helps form faeces.",
+    "variations": [
+      "large intestine",
+      "large intestines"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001"
+    ]
+  },
+  "life cycle": {
+    "word": "life cycle",
+    "definition": "series of stages an organism goes through from birth to reproduction and death",
+    "variations": [
+      "life cycle",
+      "life cycles"
+    ],
+    "emoji": "🔄",
+    "pages": [
+      "pg017_sec001",
+      "pg018_sec001"
+    ]
+  },
+  "logical operator": {
+    "word": "logical operator",
+    "definition": "A word or block that combines or changes true-or-false conditions. Examples are AND, OR and NOT.",
+    "variations": [
+      "logical operator",
+      "logical operators"
+    ],
+    "emoji": "🔀",
+    "pages": [
+      "pg070_sec001"
+    ]
+  },
+  "loop": {
+    "word": "loop",
+    "definition": "a program control structure used for repeating actions",
+    "variations": [
+      "loop",
+      "loops"
+    ],
+    "emoji": "🔁",
+    "pages": [
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg085_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "magnet": {
+    "word": "magnet",
+    "definition": "An object that can pull towards it certain materials, such as iron, and can attract or repel another magnet.",
+    "variations": [
+      "magnet",
+      "magnets"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg062_sec001",
+      "pg063_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "magnetic field": {
+    "word": "magnetic field",
+    "definition": "The region around a magnet where it can exert a magnetic force.",
+    "variations": [
+      "magnetic field",
+      "magnetic fields"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg052_sec001",
+      "pg058_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "magnetic field lines": {
+    "word": "magnetic field lines",
+    "definition": "Lines used in a drawing to show the direction and pattern of a magnetic field.",
+    "variations": [
+      "magnetic field lines",
+      "magnetic lines of force",
+      "magnetic line of force",
+      "magnetic field line"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg052_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg058_sec001"
+    ]
+  },
+  "magnetic force": {
+    "word": "magnetic force",
+    "definition": "The push or pull caused by a magnet.",
+    "variations": [
+      "magnetic force",
+      "magnetic forces"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg057_sec001",
+      "pg058_sec001",
+      "pg059_sec001"
+    ]
+  },
+  "magnetic pole": {
+    "word": "magnetic pole",
+    "definition": "One of the two parts of a magnet where its force is strongest. Each magnet has a north pole and a south pole.",
+    "variations": [
+      "magnetic pole",
+      "magnetic poles",
+      "north pole",
+      "north poles",
+      "south pole",
+      "south poles"
+    ],
+    "emoji": "🧭",
+    "pages": [
+      "pg054_sec001",
+      "pg060_sec001",
+      "pg061_sec001",
+      "pg063_sec001",
+      "pg064_sec001"
+    ]
+  },
+  "magnetism": {
+    "word": "magnetism",
+    "definition": "The effect that allows magnets to attract certain materials and to attract or repel other magnets.",
+    "variations": [
+      "magnetism"
+    ],
+    "emoji": "🧲",
+    "pages": [
+      "pg006_sec001",
+      "pg051_sec001",
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg063_sec001"
+    ]
+  },
+  "menstrual cycle": {
+    "word": "menstrual cycle",
+    "definition": "The series of changes the body goes through from the start of one menstrual period to the start of the next.",
+    "variations": [
+      "menstrual cycle",
+      "menstrual cycles"
+    ],
+    "emoji": "📅",
+    "pages": [
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg032_sec001",
+      "pg037_sec001",
+      "pg039_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg046_sec001"
+    ]
+  },
+  "menstruation": {
+    "word": "menstruation",
+    "definition": "The shedding of the lining of the uterus, which leaves the body as menstrual bleeding.",
+    "variations": [
+      "menstruation",
+      "menstrual bleeding"
+    ],
+    "emoji": "📅",
+    "pages": [
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg032_sec001",
+      "pg035_sec001",
+      "pg037_sec001",
+      "pg043_sec001"
+    ]
+  },
+  "modulus": {
+    "word": "modulus",
+    "definition": "is the remainder when you divide two (2) numbers",
+    "variations": [
+      "modulus"
+    ],
+    "emoji": "➗",
+    "pages": [
+      "pg070_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "nutrient": {
+    "word": "nutrient",
+    "definition": "substance that provides essential nourishment to living organisms, enabling growth, maintenance, and normal functioning",
+    "variations": [
+      "nutrient",
+      "nutrients"
+    ],
+    "emoji": "🥗",
+    "pages": [
+      "pg007_sec001",
+      "pg010_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg016_sec001",
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg025_sec001",
+      "pg026_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg037_sec001"
+    ]
+  },
+  "oesophagus": {
+    "word": "oesophagus",
+    "definition": "The tube that carries swallowed food from the throat to the stomach.",
+    "variations": [
+      "oesophagus",
+      "esophagus"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg012_sec001",
+      "pg014_sec001",
+      "pg015_sec001"
+    ]
+  },
+  "operator": {
+    "word": "operator",
+    "definition": "symbols that are used to represent mathematical calculations in a program, for example, addition (+)",
+    "variations": [
+      "operator",
+      "operators"
+    ],
+    "emoji": "➕",
+    "pages": [
+      "pg065_sec001",
+      "pg067_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "optimum temperature": {
+    "word": "optimum temperature",
+    "definition": "The temperature at which a living thing or process works best.",
+    "variations": [
+      "optimum temperature"
+    ],
+    "emoji": "🌡️",
+    "pages": [
+      "pg018_sec001",
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg025_sec001"
+    ]
+  },
+  "osmosis": {
+    "word": "osmosis",
+    "definition": "The movement of water through a membrane that lets water pass but holds back some dissolved substances.",
+    "variations": [
+      "osmosis"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg022_sec001",
+      "pg023_sec001"
+    ]
+  },
+  "ovary": {
+    "word": "ovary",
+    "definition": "An organ that produces egg cells in animals. In flowering plants, the ovary contains the parts that can develop into seeds.",
+    "variations": [
+      "ovary",
+      "ovaries"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg039_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001"
+    ]
+  },
+  "pancreas": {
+    "word": "pancreas",
+    "definition": "An organ that makes digestive enzymes and hormones that help control blood sugar.",
+    "variations": [
+      "pancreas"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001"
+    ]
+  },
+  "pen extension": {
+    "word": "pen extension",
+    "definition": "A set of extra Scratch blocks that lets a sprite draw lines on the stage.",
+    "variations": [
+      "pen extension"
+    ],
+    "emoji": "🖊️",
+    "pages": [
+      "pg080_sec001",
+      "pg081_sec001"
+    ]
+  },
+  "pharynx": {
+    "word": "pharynx",
+    "definition": "The part of the throat behind the mouth that food passes through on its way to the oesophagus.",
+    "variations": [
+      "pharynx"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001"
+    ]
+  },
+  "photosynthesis": {
+    "word": "photosynthesis",
+    "definition": "How green plants use light energy, water and carbon dioxide to make sugars, releasing oxygen.",
+    "variations": [
+      "photosynthesis"
+    ],
+    "emoji": "☀️",
+    "pages": [
+      "pg019_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023_sec001",
+      "pg036_sec001",
+      "pg037_sec001"
+    ]
+  },
+  "placenta": {
+    "word": "placenta",
+    "definition": "an organ that forms in the uterus during pregnancy to nourish the developing foetus",
+    "variations": [
+      "placenta"
+    ],
+    "emoji": "🤰",
+    "pages": [
+      "pg043_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "pollen": {
+    "word": "pollen",
+    "definition": "Tiny grains made by flowers and some other plants that carry cells involved in reproduction.",
+    "variations": [
+      "pollen",
+      "pollen grain",
+      "pollen grains"
+    ],
+    "emoji": "🌼",
+    "pages": [
+      "pg037_sec001"
+    ]
+  },
+  "pollination": {
+    "word": "pollination",
+    "definition": "the process by which pollen grains are transferred from the male part (anther) of a flower to the female part (stigma) of the same or another flower, enabling fertilization",
+    "variations": [
+      "pollination"
+    ],
+    "emoji": "🐝",
+    "pages": [
+      "pg019_sec001"
+    ]
+  },
+  "procedure": {
+    "word": "procedure",
+    "definition": "The ordered steps you follow when you carry out an activity or experiment.",
+    "variations": [
+      "procedure",
+      "procedures"
+    ],
+    "emoji": "📋",
+    "pages": [
+      "pg019_sec001",
+      "pg021_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg027_sec001",
+      "pg051_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg056_sec001",
+      "pg057_sec001",
+      "pg060_sec001",
+      "pg062_sec001"
+    ]
+  },
+  "program": {
+    "word": "program",
+    "definition": "A set of instructions that tells a computer what to do.",
+    "variations": [
+      "program",
+      "programs"
+    ],
+    "emoji": "🖥️",
+    "pages": [
+      "pg065_sec001",
+      "pg066_sec001",
+      "pg067_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg079_sec001",
+      "pg082_sec001",
+      "pg084_sec001",
+      "pg085_sec001",
+      "pg086_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "puberty": {
+    "word": "puberty",
+    "definition": "the stage during which the body becomes capable of sexual reproduction.",
+    "variations": [
+      "puberty"
+    ],
+    "emoji": "🧍",
+    "pages": [
+      "pg028_sec001",
+      "pg029_sec001",
+      "pg031_sec001",
+      "pg032_sec001",
+      "pg033_sec001",
+      "pg034_sec001",
+      "pg035_sec001",
+      "pg036_sec001",
+      "pg037_sec001",
+      "pg039_sec001",
+      "pg041_sec001",
+      "pg043_sec001",
+      "pg048_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "repel": {
+    "word": "repel",
+    "definition": "To push something away. For example, two like magnetic poles push away from each other.",
+    "variations": [
+      "repel",
+      "repels",
+      "repelled",
+      "repulsion"
+    ],
+    "emoji": "↔️",
+    "pages": [
+      "pg052_sec001",
+      "pg053_sec001",
+      "pg054_sec001",
+      "pg055_sec001",
+      "pg058_sec001"
+    ]
+  },
+  "reproduction": {
+    "word": "reproduction",
+    "definition": "The process by which living things produce offspring.",
+    "variations": [
+      "reproduction"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg018_sec001",
+      "pg037_sec001",
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "reproductive system": {
+    "word": "reproductive system",
+    "definition": "The organs and other body parts involved in producing offspring.",
+    "variations": [
+      "reproductive system",
+      "reproductive systems"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg006_sec001",
+      "pg031_sec001",
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg049_sec001"
+    ]
+  },
+  "risky behaviour": {
+    "word": "risky behaviour",
+    "definition": "actions that increase the likelihood of harmful consequences, including unprotected sex, substance abuse, or multiple sexual partners",
+    "variations": [
+      "risky behaviour",
+      "risky behaviours",
+      "risky behavior",
+      "risky behaviors"
+    ],
+    "emoji": "⚠️",
+    "pages": [
+      "pg033_sec001",
+      "pg047_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "root hairs": {
+    "word": "root hairs",
+    "definition": "Tiny extensions on a plant's roots that take in water and dissolved nutrients from the soil.",
+    "variations": [
+      "root hairs",
+      "root hair"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg022_sec001",
+      "pg023_sec001"
+    ]
+  },
+  "saliva": {
+    "word": "saliva",
+    "definition": "The liquid in the mouth that moistens food and starts breaking down starch.",
+    "variations": [
+      "saliva"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg009_sec001",
+      "pg011_sec001"
+    ]
+  },
+  "Scratch": {
+    "word": "Scratch",
+    "definition": "A tool for creating programs by joining blocks that represent instructions.",
+    "variations": [
+      "Scratch"
+    ],
+    "emoji": "🧩",
+    "pages": [
+      "pg066_sec001",
+      "pg068_sec001",
+      "pg070_sec001",
+      "pg072_sec001",
+      "pg073_sec001",
+      "pg077_sec001",
+      "pg079_sec001",
+      "pg080_sec001",
+      "pg083_sec001",
+      "pg086_sec001"
+    ]
+  },
+  "seedling": {
+    "word": "seedling",
+    "definition": "a young plant that emerges from a seed after germination.",
+    "variations": [
+      "seedling",
+      "seedlings"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg018_sec001",
+      "pg019_sec001",
+      "pg023_sec001",
+      "pg024_sec001",
+      "pg025_sec001"
+    ]
+  },
+  "senescence": {
+    "word": "senescence",
+    "definition": "the process of aging or growing old in plants and animals",
+    "variations": [
+      "senescence"
+    ],
+    "emoji": "🍂",
+    "pages": [
+      "pg018_sec001",
+      "pg019_sec001"
+    ]
+  },
+  "sequence": {
+    "word": "sequence",
+    "definition": "A set of actions or instructions arranged in the order they should happen.",
+    "variations": [
+      "sequence",
+      "sequences",
+      "sequential",
+      "sequence control structure",
+      "sequence control structures"
+    ],
+    "emoji": "➡️",
+    "pages": [
+      "pg065_sec001",
+      "pg066_sec001",
+      "pg067_sec001",
+      "pg072_sec001",
+      "pg085_sec001"
+    ]
+  },
+  "sexual reproduction": {
+    "word": "sexual reproduction",
+    "definition": "Reproduction in which a male and a female reproductive cell join.",
+    "variations": [
+      "sexual reproduction"
+    ],
+    "emoji": "🌱",
+    "pages": [
+      "pg038_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "small intestine": {
+    "word": "small intestine",
+    "definition": "The long part of the digestive tract where most digestion and nutrient absorption happens.",
+    "variations": [
+      "small intestine",
+      "small intestines"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001"
+    ]
+  },
+  "soil moisture": {
+    "word": "soil moisture",
+    "definition": "The amount of water held in soil.",
+    "variations": [
+      "soil moisture"
+    ],
+    "emoji": "💧",
+    "pages": [
+      "pg024_sec001",
+      "pg025_sec001"
+    ]
+  },
+  "sperm": {
+    "word": "sperm",
+    "definition": "The male reproductive cell.",
+    "variations": [
+      "sperm",
+      "sperm cell",
+      "sperm cells"
+    ],
+    "emoji": "🔬",
+    "pages": [
+      "pg038_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg048_sec001",
+      "pg049_sec001"
+    ]
+  },
+  "sprite": {
+    "word": "sprite",
+    "definition": "A character or object in Scratch that can be controlled with code.",
+    "variations": [
+      "sprite",
+      "sprites"
+    ],
+    "emoji": "🎮",
+    "pages": [
+      "pg068_sec001",
+      "pg073_sec001",
+      "pg074_sec001",
+      "pg075_sec001",
+      "pg076_sec001",
+      "pg077_sec001",
+      "pg078_sec001",
+      "pg081_sec001",
+      "pg082_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg086_sec001"
+    ]
+  },
+  "starch": {
+    "word": "starch",
+    "definition": "A carbohydrate found in plant foods such as maize, rice and potatoes.",
+    "variations": [
+      "starch"
+    ],
+    "emoji": "🌽",
+    "pages": [
+      "pg009_sec001",
+      "pg010_sec001"
+    ]
+  },
+  "stomach": {
+    "word": "stomach",
+    "definition": "The muscular organ that mixes food with digestive juices before it moves to the small intestine.",
+    "variations": [
+      "stomach"
+    ],
+    "emoji": "🍽️",
+    "pages": [
+      "pg008_sec001",
+      "pg009_sec001",
+      "pg010_sec001",
+      "pg011_sec001",
+      "pg012_sec001",
+      "pg013_sec001",
+      "pg014_sec001",
+      "pg015_sec001",
+      "pg016_sec001",
+      "pg031_sec001"
+    ]
+  },
+  "stunted growth": {
+    "word": "stunted growth",
+    "definition": "a condition where a plant or an animal does not grow to its normal size because of lacking proper food, care, or is affected by diseases",
+    "variations": [
+      "stunted growth"
+    ],
+    "emoji": "🪴",
+    "pages": [
+      "pg025_sec001",
+      "pg037_sec001"
+    ]
+  },
+  "tadpole": {
+    "word": "tadpole",
+    "definition": "A young frog that lives in water and at first has a tail.",
+    "variations": [
+      "tadpole",
+      "tadpoles"
+    ],
+    "emoji": "🐸",
+    "pages": [
+      "pg027_sec001"
+    ]
+  },
+  "testis": {
+    "word": "testis",
+    "definition": "One of the organs that produce sperm and the hormone testosterone.",
+    "variations": [
+      "testis",
+      "testes",
+      "testicle",
+      "testicles"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg031_sec001",
+      "pg039_sec001",
+      "pg040_sec001",
+      "pg041_sec001",
+      "pg044_sec001",
+      "pg045_sec001",
+      "pg049_sec001"
+    ]
+  },
+  "ulcer": {
+    "word": "ulcer",
+    "definition": "An open sore. A stomach ulcer is a sore on the lining of the stomach.",
+    "variations": [
+      "ulcer",
+      "ulcers",
+      "stomach ulcer",
+      "stomach ulcers"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg013_sec001",
+      "pg015_sec001"
+    ]
+  },
+  "uterus": {
+    "word": "uterus",
+    "definition": "The organ in which an embryo and later a foetus develop during pregnancy.",
+    "variations": [
+      "uterus",
+      "uterine"
+    ],
+    "emoji": "🩺",
+    "pages": [
+      "pg029_sec001",
+      "pg030_sec001",
+      "pg031_sec001",
+      "pg042_sec001",
+      "pg043_sec001",
+      "pg046_sec001",
+      "pg047_sec001",
+      "pg048_sec001",
+      "pg049_sec001",
+      "pg050_sec001"
+    ]
+  },
+  "variable": {
+    "word": "variable",
+    "definition": "a word that is used to represent the value of a quantity in a program",
+    "variations": [
+      "variable",
+      "variables"
+    ],
+    "emoji": "🔢",
+    "pages": [
+      "pg065_sec001",
+      "pg067_sec001",
+      "pg068_sec001",
+      "pg069_sec001",
+      "pg070_sec001",
+      "pg071_sec001",
+      "pg072_sec001",
+      "pg083_sec001",
+      "pg084_sec001",
+      "pg088_sec001"
+    ]
+  },
+  "vegetative stage": {
+    "word": "vegetative stage",
+    "definition": "The time when a young plant is growing roots, stems and leaves before it flowers.",
+    "variations": [
+      "vegetative stage"
+    ],
+    "emoji": "🌿",
+    "pages": [
+      "pg018_sec001",
+      "pg019_sec001"
+    ]
+  }
+}

@@ -10,22 +10,47 @@
     <link href="./content/tailwind_output.css" rel="stylesheet">
     <link href="./assets/libs/fontawesome/css/all.min.css" rel="stylesheet">
     <link href="./assets/fonts.css?v=20260824-14" rel="stylesheet">
-    <link href="./assets/book-fidelity.css?v=20260912-1" rel="stylesheet">
+    <link href="./assets/book-fidelity.css?v=3" rel="stylesheet">
+    <link href="./assets/responsive-reader.css?v=3" rel="stylesheet">
+    <link href="./assets/mobile-sheet-drag.css?v=3" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible&amp;display=swap" rel="stylesheet">
 
     <style>
       body, p, h1, h2, h3, h4, h5, h6, span, div, button, input, textarea, select { font-family: 'Atkinson Hyperlegible','Merriweather',sans-serif; }
-    </style></head>
+
+      #content {
+        width: 100% !important;
+        max-width: calc(var(--book-page-width) * var(--book-display-scale)) !important;
+        min-width: 0;
+        height: auto;
+        min-height: 0;
+        zoom: 1;
+      }
+
+      #content > [data-cover-position="front"] {
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0;
+        height: auto !important;
+        max-height: none !important;
+        min-height: 0 !important;
+      }
+
+      #content [data-cover-position="front"] img {
+        max-height: none !important;
+      }
+    </style>
+</head>
 
 <body class="min-h-screen flex items-center justify-center">
     <main class="w-full">
       <div id="content" class="container opacity-0">
-  <section data-section-type="front_cover" data-cover-position="front" data-section-id="pg001_sec001" class="relative mx-auto flex min-h-screen w-full max-w-5xl items-center justify-center overflow-hidden bg-[#b1370d]">
+  <section data-section-type="front_cover" data-cover-position="front" data-section-id="pg001_sec001" class="relative overflow-hidden bg-[#b1370d]">
     <h1 class="sr-only">Science Pupil’s Book Standard Five</h1>
     <figure class="m-0 flex w-full items-center justify-center">
-      <img data-id="pg001_im001" src="images/pg001_front_cover.png" alt="Front cover of Science Pupil’s Book Standard Five. The orange cover shows the human digestive system and colourful computer coding blocks. It identifies the Tanzania Institute of Education as the publisher and states: Property of the Government of the United Republic of Tanzania, Not for Sale." class="block object-contain" style="width: 100% !important; max-width: 100% !important; height: auto !important; max-height: none !important; object-fit: contain !important;">
+      <img data-id="pg001_im001" src="images/pg001_front_cover.png" width="2079" height="2953" alt="Front cover of Science Pupil’s Book Standard Five. The orange cover shows the human digestive system and colourful computer coding blocks. It identifies the Tanzania Institute of Education as the publisher and states: Property of the Government of the United Republic of Tanzania, Not for Sale." class="block object-contain">
     </figure>
   </section>
 </div>
@@ -34,9 +59,10 @@
     <div class="relative z-50" id="interface-container"></div>
     <div class="relative z-50" id="nav-container"></div>
     <script src="./assets/book-layout.js"></script>
-    <script src="./assets/offline-preloader.js?v=20260913-3"></script>
+    <script src="./assets/offline-preloader.js?v=3"></script>
     <script src="./assets/scorm.js?v=20260824-27"></script>
-    <script src="./assets/base.bundle.local.js"></script>
+    <script src="./assets/base.bundle.local.js?v=3"></script>
+    <script src="./assets/mobile-sheet-drag.js?v=3"></script>
 </body>
 
 </html>

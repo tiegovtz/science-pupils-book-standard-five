@@ -1,0 +1,403 @@
+/* Tailwind utilities used by the responsive reader runtime that the Science bundle did not already include. */
+@layer utilities {
+  .top-1\.5 {
+    top: calc(var(--spacing) * 1.5);
+  }
+  .right-1\.5 {
+    right: calc(var(--spacing) * 1.5);
+  }
+  .z-\[54\] {
+    z-index: 54;
+  }
+  .h-1\.5 {
+    height: calc(var(--spacing) * 1.5);
+  }
+  .h-\[72dvh\] {
+    height: 72dvh;
+  }
+  .max-h-\[85dvh\] {
+    max-height: 85dvh;
+  }
+  .min-h-\[4\.5rem\] {
+    min-height: 4.5rem;
+  }
+  .w-\[calc\(33\.333\%-0\.4rem\)\] {
+    width: calc(33.333% - 0.4rem);
+  }
+  .w-\[calc\(50\%-0\.25rem\)\] {
+    width: calc(50% - 0.25rem);
+  }
+  .max-w-\[calc\(100vw-1rem\)\] {
+    max-width: calc(100vw - 1rem);
+  }
+  .cursor-grabbing {
+    cursor: grabbing;
+  }
+  .gap-0 {
+    gap: calc(var(--spacing) * 0);
+  }
+  .rounded-t-2xl {
+    border-top-left-radius: var(--radius-2xl);
+    border-top-right-radius: var(--radius-2xl);
+  }
+  .bg-black\/70 {
+    background-color: color-mix(in srgb, #000 70%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-black) 70%, transparent);
+    }
+  }
+  .bg-muted-foreground\/25 {
+    background-color: var(--muted-foreground);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--muted-foreground) 25%, transparent);
+    }
+  }
+  .pb-\[env\(safe-area-inset-bottom\)\] {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .pb-\[max\(1rem\,env\(safe-area-inset-bottom\)\)\] {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .text-white\/80 {
+    color: color-mix(in srgb, #fff 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 80%, transparent);
+    }
+  }
+  .ease-in-out {
+    --tw-ease: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-timing-function: var(--tw-ease);
+  }
+  .hover\:bg-black\/90 {
+    &:hover {
+      @media (hover: hover) {
+        background-color: color-mix(in srgb, #000 90%, transparent);
+        @supports (color: color-mix(in lab, red, red)) {
+          background-color: color-mix(in oklab, var(--color-black) 90%, transparent);
+        }
+      }
+    }
+  }
+  .data-ending-style\:opacity-0 {
+    &[data-ending-style] {
+      opacity: 0%;
+    }
+  }
+  .data-starting-style\:opacity-0 {
+    &[data-starting-style] {
+      opacity: 0%;
+    }
+  }
+  .data-\[side\=bottom\]\:inset-x-0 {
+    &[data-side="bottom"] {
+      inset-inline: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=bottom\]\:bottom-0 {
+    &[data-side="bottom"] {
+      bottom: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=bottom\]\:h-auto {
+    &[data-side="bottom"] {
+      height: auto;
+    }
+  }
+  .data-\[side\=bottom\]\:border-t {
+    &[data-side="bottom"] {
+      border-top-style: var(--tw-border-style);
+      border-top-width: 1px;
+    }
+  }
+  .data-\[side\=bottom\]\:data-ending-style\:translate-y-\[2\.5rem\] {
+    &[data-side="bottom"] {
+      &[data-ending-style] {
+        --tw-translate-y: 2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=bottom\]\:data-starting-style\:translate-y-\[2\.5rem\] {
+    &[data-side="bottom"] {
+      &[data-starting-style] {
+        --tw-translate-y: 2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=left\]\:inset-y-0 {
+    &[data-side="left"] {
+      inset-block: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=left\]\:left-0 {
+    &[data-side="left"] {
+      left: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=left\]\:h-full {
+    &[data-side="left"] {
+      height: 100%;
+    }
+  }
+  .data-\[side\=left\]\:w-3\/4 {
+    &[data-side="left"] {
+      width: calc(3 / 4 * 100%);
+    }
+  }
+  .data-\[side\=left\]\:border-r {
+    &[data-side="left"] {
+      border-right-style: var(--tw-border-style);
+      border-right-width: 1px;
+    }
+  }
+  .data-\[side\=left\]\:data-ending-style\:translate-x-\[-2\.5rem\] {
+    &[data-side="left"] {
+      &[data-ending-style] {
+        --tw-translate-x: -2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=left\]\:data-starting-style\:translate-x-\[-2\.5rem\] {
+    &[data-side="left"] {
+      &[data-starting-style] {
+        --tw-translate-x: -2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=right\]\:inset-y-0 {
+    &[data-side="right"] {
+      inset-block: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=right\]\:right-0 {
+    &[data-side="right"] {
+      right: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=right\]\:h-full {
+    &[data-side="right"] {
+      height: 100%;
+    }
+  }
+  .data-\[side\=right\]\:w-3\/4 {
+    &[data-side="right"] {
+      width: calc(3 / 4 * 100%);
+    }
+  }
+  .data-\[side\=right\]\:border-l {
+    &[data-side="right"] {
+      border-left-style: var(--tw-border-style);
+      border-left-width: 1px;
+    }
+  }
+  .data-\[side\=right\]\:data-ending-style\:translate-x-\[2\.5rem\] {
+    &[data-side="right"] {
+      &[data-ending-style] {
+        --tw-translate-x: 2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=right\]\:data-starting-style\:translate-x-\[2\.5rem\] {
+    &[data-side="right"] {
+      &[data-starting-style] {
+        --tw-translate-x: 2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=top\]\:inset-x-0 {
+    &[data-side="top"] {
+      inset-inline: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=top\]\:top-0 {
+    &[data-side="top"] {
+      top: calc(var(--spacing) * 0);
+    }
+  }
+  .data-\[side\=top\]\:h-auto {
+    &[data-side="top"] {
+      height: auto;
+    }
+  }
+  .data-\[side\=top\]\:border-b {
+    &[data-side="top"] {
+      border-bottom-style: var(--tw-border-style);
+      border-bottom-width: 1px;
+    }
+  }
+  .data-\[side\=top\]\:data-ending-style\:translate-y-\[-2\.5rem\] {
+    &[data-side="top"] {
+      &[data-ending-style] {
+        --tw-translate-y: -2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .data-\[side\=top\]\:data-starting-style\:translate-y-\[-2\.5rem\] {
+    &[data-side="top"] {
+      &[data-starting-style] {
+        --tw-translate-y: -2.5rem;
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .supports-\[backdrop-filter\]\:bg-popover\/85 {
+    @supports (backdrop-filter: var(--tw)) {
+      background-color: var(--popover);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--popover) 85%, transparent);
+      }
+    }
+  }
+  .sm\:inline-flex {
+    @media (width >= 40rem) {
+      display: inline-flex;
+    }
+  }
+  .sm\:w-auto {
+    @media (width >= 40rem) {
+      width: auto;
+    }
+  }
+  .sm\:flex-none {
+    @media (width >= 40rem) {
+      flex: none;
+    }
+  }
+  .sm\:items-center {
+    @media (width >= 40rem) {
+      align-items: center;
+    }
+  }
+  .sm\:justify-between {
+    @media (width >= 40rem) {
+      justify-content: space-between;
+    }
+  }
+  .sm\:gap-2 {
+    @media (width >= 40rem) {
+      gap: calc(var(--spacing) * 2);
+    }
+  }
+  .sm\:px-4 {
+    @media (width >= 40rem) {
+      padding-inline: calc(var(--spacing) * 4);
+    }
+  }
+  .data-\[side\=left\]\:sm\:max-w-sm {
+    &[data-side="left"] {
+      @media (width >= 40rem) {
+        max-width: var(--container-sm);
+      }
+    }
+  }
+  .data-\[side\=right\]\:sm\:max-w-sm {
+    &[data-side="right"] {
+      @media (width >= 40rem) {
+        max-width: var(--container-sm);
+      }
+    }
+  }
+  .dark\:bg-blue-500 {
+    &:is(.dark *) {
+      background-color: var(--color-blue-500);
+    }
+  }
+  .dark\:bg-emerald-500 {
+    &:is(.dark *) {
+      background-color: var(--color-emerald-500);
+    }
+  }
+  .dark\:hover\:bg-blue-400 {
+    &:is(.dark *) {
+      &:hover {
+        @media (hover: hover) {
+          background-color: var(--color-blue-400);
+        }
+      }
+    }
+  }
+  .dark\:hover\:bg-emerald-400 {
+    &:is(.dark *) {
+      &:hover {
+        @media (hover: hover) {
+          background-color: var(--color-emerald-400);
+        }
+      }
+    }
+  }
+}
+
+/* Keep the accessibility tiles reachable when the phone is held sideways. */
+[data-reader-tools-sheet] {
+  max-height: 85dvh;
+  overflow-y: auto;
+}
+
+/* Keep the narration controls together on narrow phones. */
+@media (max-width: 359px) {
+  [data-reader-audio-controls] {
+    max-width: calc(100vw - 1rem);
+  }
+
+  [data-reader-audio-controls] > [data-slot="dropdown-menu-trigger"] {
+    min-width: 0;
+    padding-inline: 0.5rem;
+  }
+}
+
+/* Keep activity and narration controls on separate rows when both are open. */
+body {
+  --reader-dock-offset: calc(env(safe-area-inset-bottom) + var(--dock-height, 60px));
+  --reader-activity-height: 3.75rem;
+}
+
+body[data-activity-dock="bottom"] {
+  padding-bottom: calc(var(--nav-height) + var(--reader-activity-height));
+}
+
+body[data-activity-dock="bottom"]:has([data-reader-audio-controls]) {
+  padding-bottom: calc(var(--nav-height) + 2 * var(--reader-activity-height));
+}
+
+body[data-activity-dock="bottom"]:has([data-reader-audio-controls]) [data-reader-activity-controls] {
+  bottom: calc(var(--reader-dock-offset) + 4.75rem);
+}
+
+/* Reserve space below the sign-language player for the reader controls. */
+[data-sign-language-player] {
+  --sign-player-width: min(320px, calc(100vw - 2rem));
+  --sign-dock-clearance: max(5rem, calc(var(--reader-dock-offset) + 0.75rem));
+  --sign-video-height: min(
+    calc(var(--sign-player-width) / var(--sign-video-aspect)),
+    max(0px, calc(100dvh - var(--sign-dock-clearance) - var(--sign-handle-height)))
+  );
+  bottom: var(--sign-dock-clearance);
+  width: var(--sign-player-width);
+  height: calc(var(--sign-video-height) + var(--sign-handle-height));
+}
+
+body:has([data-reader-audio-controls]) [data-sign-language-player],
+body[data-activity-dock="bottom"] [data-sign-language-player] {
+  --sign-dock-clearance: calc(var(--reader-dock-offset) + 4.75rem);
+}
+
+body[data-activity-dock="bottom"]:has([data-reader-audio-controls]) [data-sign-language-player] {
+  --sign-dock-clearance: calc(var(--reader-dock-offset) + var(--reader-activity-height) + 5rem);
+}
+
+[data-sign-language-player][data-sign-video-positioned] {
+  top: clamp(0px, var(--sign-video-y), calc(100dvh - var(--sign-dock-clearance) - var(--sign-video-height) - var(--sign-handle-height)));
+  right: auto;
+  bottom: auto;
+  left: clamp(0px, var(--sign-video-x), calc(100vw - var(--sign-player-width)));
+}
+
+[data-sign-language-player] > video {
+  height: var(--sign-video-height);
+}

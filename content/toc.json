@@ -3,13 +3,13 @@
     "section_id": "pg001_sec001",
     "href": "index.html",
     "title": "Science",
-    "chapter_id": "pg001_n0002"
+    "chapter_id": "pg001_im001"
   },
   {
     "section_id": "pg001_sec002",
     "href": "pg001_sec002.html",
     "title": "Certificate of Approval",
-    "chapter_id": "pg001_gp002_tx001"
+    "chapter_id": "pg001_im002"
   },
   {
     "section_id": "pg003_sec001",
@@ -32,7 +32,7 @@
   {
     "section_id": "pg007_sec001",
     "href": "pg007_sec001.html",
-    "title": "Chapter One",
+    "title": "Chapter One: Digestive system",
     "chapter_id": "pg007_n0002"
   },
   {
@@ -92,7 +92,7 @@
   {
     "section_id": "pg017_sec001",
     "href": "pg017_sec001.html",
-    "title": "Chapter Two",
+    "title": "Chapter Two: Growth and development in plants and animals",
     "chapter_id": "pg017_n0002"
   },
   {
@@ -218,7 +218,7 @@
   {
     "section_id": "pg038_sec001",
     "href": "pg038_sec001.html",
-    "title": "Chapter Three",
+    "title": "Chapter Three: Reproductive system",
     "chapter_id": "pg038_n0002"
   },
   {
@@ -284,7 +284,7 @@
   {
     "section_id": "pg051_sec001",
     "href": "pg051_sec001.html",
-    "title": "Chapter Four",
+    "title": "Chapter Four: Magnetism",
     "chapter_id": "pg051_n0002"
   },
   {
@@ -368,7 +368,7 @@
   {
     "section_id": "pg065_sec001",
     "href": "pg065_sec001.html",
-    "title": "Chapter Five",
+    "title": "Chapter Five: Computer coding",
     "chapter_id": "pg065_n0002"
   },
   {
@@ -410,8 +410,8 @@
   {
     "section_id": "pg072_sec001",
     "href": "pg072_sec001.html",
-    "title": "Code blocks",
-    "chapter_id": "pg072_n0002"
+    "title": "Repetition control structure",
+    "chapter_id": "pg072_n0026"
   },
   {
     "section_id": "pg074_sec001",

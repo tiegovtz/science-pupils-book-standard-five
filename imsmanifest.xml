@@ -115,6 +115,10 @@
       <file href="pg088_sec001.html"/>
       <file href="pg001_sec002.html"/>
       <file href="pg089_sec001.html"/>
+      <file href="assets/responsive-reader.css"/>
+      <file href="assets/mobile-sheet-drag.css"/>
+      <file href="assets/mobile-sheet-drag.js"/>
+      <file href="content/i18n/en-GB/glossary.json"/>
     </resource>
   </resources>
 
